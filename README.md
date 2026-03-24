@@ -22,8 +22,8 @@ El dashboard incluye varias pestañas de análisis:
 
 1. **Clonar el repositorio:**
    ```bash
-   git clone https://github.com/JulianZulFont/AppDash_3.git
-   cd AppDash_3
+   git clone https://github.com/EstebanCardenas/ProyectoVyS.git
+   cd ProyectoVyS
    ```
 
 2. **Crear un entorno virtual:**
